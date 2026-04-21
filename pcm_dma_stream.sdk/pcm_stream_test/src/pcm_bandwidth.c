@@ -263,6 +263,7 @@ int main()
         xil_printf("XAxiDma_SimpleTransfer(S2MM) failed2! %d\r\n", Status);
         return XST_FAILURE;
     }
+    /****************************** */
     // while (!rx_done && !error) {
     //     // 等待传输完成或报错退出
     // }
