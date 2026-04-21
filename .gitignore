@@ -1,0 +1,22 @@
+﻿# Vivado
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.dcp
+.Xil/
+*.runs/
+*.sim/
+*.cache/
+*.hw/
+*.ip_user_files/
+# SDK
+.metadata/
+RemoteSystemsTempFiles/
+Debug/
+Release/
+*.bit
+*.hdf
+*.elf

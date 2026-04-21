@@ -1,0 +1,16 @@
+# Vivado 忽略规则
+*.jou
+*.log
+*.str
+*.zip
+*.dmp
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/*/ip/*/
+*.srcs/*/ipshared/
+*.srcs/*/hdl/
+*.xpr.zip

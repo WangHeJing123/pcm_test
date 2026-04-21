@@ -1,0 +1,78 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 6.8.11  2018-08-07 bk=1.4403 VDI=40 GEI=35 GUI=JA:9.0 non-TLS-threadsafe
+#  -string -flagsOSRD
+preplace port CKE_0 -pg 1 -y 540 -defaultsOSRD
+preplace port clk_in1_p -pg 1 -y 480 -defaultsOSRD
+preplace port PCM_WAKE -pg 1 -y 520 -defaultsOSRD
+preplace port PCM_ODT -pg 1 -y 500 -defaultsOSRD
+preplace port VPSH_EN -pg 1 -y 420 -defaultsOSRD
+preplace port VNH_EN -pg 1 -y 460 -defaultsOSRD
+preplace port PCM_RESET -pg 1 -y 480 -defaultsOSRD
+preplace port DBI_DM_n_0 -pg 1 -y 700 -defaultsOSRD
+preplace port uart_rxd -pg 1 -y 500 -defaultsOSRD
+preplace port CK_c_0 -pg 1 -y 580 -defaultsOSRD
+preplace port CK_t_0 -pg 1 -y 560 -defaultsOSRD
+preplace port ALERT_N -pg 1 -y 710 -defaultsOSRD
+preplace port VPH_EN -pg 1 -y 440 -defaultsOSRD
+preplace port clk_in1_n -pg 1 -y 230 -defaultsOSRD
+preplace portBus CS_n_0 -pg 1 -y 620 -defaultsOSRD
+preplace portBus CA_0 -pg 1 -y 600 -defaultsOSRD
+preplace portBus DQ_0 -pg 1 -y 640 -defaultsOSRD
+preplace portBus DQS_C_0 -pg 1 -y 680 -defaultsOSRD
+preplace portBus DQS_T_0 -pg 1 -y 660 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 2 -y 370 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 3 -y 140 -defaultsOSRD
+preplace inst rst_ps8_0_96M -pg 1 -lvl 1 -y 610 -defaultsOSRD -resize 300 156
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 1 -y 320 -defaultsOSRD
+preplace inst smartconnect_1 -pg 1 -lvl 5 -y 100 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 7 -y 250 -defaultsOSRD
+preplace inst pcm_whole_top_1 -pg 1 -lvl 5 -y 540 -defaultsOSRD
+preplace inst xlconcat_1 -pg 1 -lvl 4 -y 390 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 7 -y 110 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 6 -y 110 -defaultsOSRD
+preplace netloc smartconnect_0_M01_AXI 1 2 3 NJ 380 1710J 500 NJ
+preplace netloc clk_in1_n_1 1 0 5 NJ 230 NJ 230 1340J 300 NJ 300 1960J
+preplace netloc pcm_whole_top_1_CKE_0 1 5 3 N 540 NJ 540 N
+preplace netloc pcm_whole_top_1_PCM_RESET 1 5 3 N 480 N 480 NJ
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 6 -30 220 820 240 1360 310 N 310 1980 210 2270
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 6 1 N
+preplace netloc pcm_whole_top_1_CA_0 1 5 3 N 600 NJ 600 N
+preplace netloc pcm_whole_top_1_CK_t_0 1 5 3 N 560 NJ 560 N
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 1 4 810J 20 NJ 20 N 20 1970
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_LPD 1 1 1 830
+preplace netloc axi_bram_ctrl_0_BRAM_PORTB 1 6 1 N
+preplace netloc xlconcat_1_dout 1 0 5 -20 460 NJ 460 NJ 460 NJ 460 1950
+preplace netloc pcm_whole_top_1_VNH_EN 1 5 3 N 460 N 460 NJ
+preplace netloc smartconnect_0_M00_AXI 1 2 1 1320
+preplace netloc axi_dma_0_s2mm_introut 1 3 1 1720
+preplace netloc axi_dma_0_M_AXI_MM2S 1 3 2 N 80 N
+preplace netloc xlconcat_0_dout 1 0 8 -20 210 NJ 210 1330J 320 NJ 320 NJ 320 NJ 320 NJ 320 2930
+preplace netloc pcm_whole_top_1_PCM_ODT 1 5 3 N 500 N 500 NJ
+preplace netloc pcm_whole_top_1_VPSH_EN 1 5 3 N 420 N 420 N
+preplace netloc axi_dma_0_mm2s_introut 1 3 1 1740
+preplace netloc pcm_whole_top_1_VPH_EN 1 5 3 N 440 N 440 NJ
+preplace netloc axi_dma_0_M_AXI_S2MM 1 3 2 N 100 N
+preplace netloc pcm_whole_top_1_CS_n_0 1 5 3 N 620 NJ 620 N
+preplace netloc pcm_whole_top_1_CK_c_0 1 5 3 N 580 NJ 580 N
+preplace netloc pcm_whole_top_1_PCM_WAKE 1 5 3 N 520 N 520 NJ
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 5 -20 490 810 490 N 490 N 490 1940
+preplace netloc pcm_whole_top_1_axi_tx 1 2 4 1370 280 NJ 280 NJ 280 2270J
+preplace netloc Net1 1 5 3 N 660 NJ 660 N
+preplace netloc Net 1 5 3 N 640 NJ 640 N
+preplace netloc rst_ps8_0_96M_peripheral_aresetn 1 1 5 840 290 1350 290 1730 200 1960J 200 2280J
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 3 2 NJ 120 1970
+preplace netloc pcm_whole_top_1_ack_interrupt 1 5 2 2280 250 N
+preplace netloc Net2 1 5 3 N 680 NJ 680 N
+preplace netloc smartconnect_1_M00_AXI 1 5 1 2270
+preplace netloc ALERT_N_1 1 0 5 -40J 510 NJ 510 NJ 510 NJ 510 1930J
+preplace netloc clk_in1_p_1 1 0 5 NJ 480 NJ 480 NJ 480 NJ 480 1950J
+preplace netloc Net3 1 5 3 N 700 NJ 700 N
+levelinfo -pg 1 -60 510 1180 1540 1840 2130 2580 2830 2950 -top -750 -bot 1490
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_board_cnt":"2",
+   "da_clkrst_cnt":"3"
+}
